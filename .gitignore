@@ -1,0 +1,13 @@
+# Dossiers de configuration d'IDE (VS Code, PhpStorm)
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs d'erreurs PHP
+*.log
+
+# Fichiers temporaires
+*.tmp
